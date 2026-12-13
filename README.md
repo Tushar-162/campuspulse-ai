@@ -1,4 +1,4 @@
-<img width="476" height="509" alt="image" src="https://github.com/user-attachments/assets/7878417b-e727-4ef7-95d8-b608d533de40" /># campuspulse-ai
+# campuspulse-ai
 AI-powered campus notice and deadline management platform built using AWS serverless architecture for AWS CodeQuest 2026.
 
 
